@@ -1,0 +1,16 @@
+{
+  "name": "galatama-azka",
+  "version": "1.0.0",
+  "description": "Galatama AZKA live leaderboard with Roblox chat OCR and OBS overlay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}

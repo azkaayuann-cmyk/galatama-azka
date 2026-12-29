@@ -1,0 +1,38 @@
+{
+  "title": "GALATAMA AZKA",
+  "duration": 3600,
+  "remaining": 3600,
+  "running": false,
+  "players": [
+    {
+      "id": "beliung_vanzz",
+      "username": "beliung_vanzz",
+      "displayName": "Kazz",
+      "points": 0,
+      "catches": 0,
+      "secret": 0,
+      "forgotten": 0,
+      "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3874E756B6B6016BDF795D74537CD0A2-Png/150/150/AvatarHeadshot/Png/isCircular",
+      "joinedAt": 1798533904456
+    }
+  ],
+  "events": [
+    {
+      "id": 1798533904456.211,
+      "text": "Kazz (@beliung_vanzz) masuk ke galatama.",
+      "type": "join",
+      "at": "2026-12-29T08:45:04.456Z"
+    }
+  ],
+  "settings": {
+    "Forgotten": 10,
+    "Secret": 2,
+    "Mythic": 1,
+    "Mutasi": 1,
+    "Shiny": 1,
+    "Big": 1,
+    "secretNames": [],
+    "forgottenNames": []
+  },
+  "seen": []
+}
